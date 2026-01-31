@@ -1,0 +1,107 @@
+{
+  "grey or blue structure": {
+    "num_samples": 58,
+    "num_prototypes": 3,
+    "method": "kmeans-3",
+    "prototype_indices": [
+      0,
+      1,
+      2
+    ]
+  },
+  "black dot or clods,  peripheral": {
+    "num_samples": 48,
+    "num_prototypes": 3,
+    "method": "kmeans-3",
+    "prototype_indices": [
+      3,
+      4,
+      5
+    ]
+  },
+  "eccentric structureless area": {
+    "num_samples": 8,
+    "num_prototypes": 1,
+    "method": "mean",
+    "prototype_indices": [
+      6
+    ]
+  },
+  "dotted vessels": {
+    "num_samples": 2,
+    "num_prototypes": 2,
+    "method": "exemplar",
+    "prototype_indices": [
+      7,
+      8
+    ]
+  },
+  "thick lines,  reticular or branched": {
+    "num_samples": 7,
+    "num_prototypes": 1,
+    "method": "mean",
+    "prototype_indices": [
+      9
+    ]
+  },
+  "angulated lines": {
+    "num_samples": 7,
+    "num_prototypes": 1,
+    "method": "mean",
+    "prototype_indices": [
+      10
+    ]
+  },
+  "ulceration": {
+    "num_samples": 2,
+    "num_prototypes": 2,
+    "method": "exemplar",
+    "prototype_indices": [
+      11,
+      12
+    ]
+  },
+  "regression": {
+    "num_samples": 5,
+    "num_prototypes": 1,
+    "method": "mean",
+    "prototype_indices": [
+      13
+    ]
+  },
+  "grey circle": {
+    "num_samples": 20,
+    "num_prototypes": 3,
+    "method": "kmeans-3",
+    "prototype_indices": [
+      14,
+      15,
+      16
+    ]
+  },
+  "lines radial or pseudopods": {
+    "num_samples": 5,
+    "num_prototypes": 1,
+    "method": "mean",
+    "prototype_indices": [
+      17
+    ]
+  },
+  "grey dots": {
+    "num_samples": 2,
+    "num_prototypes": 2,
+    "method": "exemplar",
+    "prototype_indices": [
+      18,
+      19
+    ]
+  },
+  "pigmented circle": {
+    "num_samples": 4,
+    "num_prototypes": 1,
+    "method": "mean",
+    "prototype_indices": [
+      20
+    ]
+  }
+}
